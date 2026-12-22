@@ -1,0 +1,12 @@
+@font-face{font-family:Futurism;src:url(assets/Futurism-Black.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Futurism;src:url(assets/Futurism-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Assistant;src:url(assets/Assistant-var-heb.woff2) format("woff2");font-weight:200 800;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Assistant,Heebo,sans-serif;line-height:1.55}
+button{font:inherit;cursor:pointer;border:0}
+.gold-d{background:linear-gradient(180deg,#FFFFFF,#FFB347);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold-l{background:linear-gradient(180deg,#B8894A,#D1B380 45%,#8C6B3A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot{text-align:center;font-size:15px;padding:30px 20px 40px}
+.foot b{display:block;font-family:Futurism;font-weight:700;font-size:17px}
+.foot a{color:#FF6B35;text-decoration:none;font-weight:700}
